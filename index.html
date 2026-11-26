@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabela</title>
+    <link rel="shortcut icon" href="study_20.ico" type="image/x-icon">
+
+<style>
+        table th,td {
+            border: 1px solid rgb(160 160 160);
+            padding: 15px 30px;
+        }
+
+        
+        table tr:hover td,th {
+            background-color: gray;
+            /*  */
+        }
+
+        table th:hover {
+            background-color: gray;
+        }
+
+        th.linha {
+            background-color: rgb(124, 236, 124);
+        }
+
+        td#black {
+            background-color: black;
+        }
+        caption, tfoot.rodape {
+            background-color: rgb(4, 71, 4);
+            color: white;
+            text-align: left;
+            font-size: 15pt;
+            font-family: Arial, Helvetica, sans-serif;
+}
+
+footer#sp {
+    color: gray;
+    font-size: 12pt;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+a.rede_sociais {
+    color: gray;
+    font-size: 12pt;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
+    
+</style>
+</head>
+
+<body>    
+<table>
+    <caption>Tabela Nome x Turno </caption>
+
+    <thead>
+        <tr>
+            <td id="black">&nbsp;</td>
+            <!-- cria um espaço em branco -->
+            <th scope="col" class="linha">Nome</th>
+            <th scope="col" class="linha">Idade</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <th scope="row" class="linha">Manha</th>
+            <td id="1">Emilia</td>
+            <td>16</td>
+        </tr>
+        <tr>
+            <th scope="row" class="linha">Tarde</th>
+            <td id="2">Maria</td>
+            <td>17</td>
+        </tr>
+        <tr>
+            <th scope="row" class="linha">Intermediário</th>
+            <td id="3">João</td>
+            <td>16</td>
+        </tr>
+    </tbody>
+
+    <tfoot class="rodape">
+        <tr>
+            <td colspan="3" align="right">Atulização Nov/2026</td>
+        </tr>
+    </tfoot>
+</table> <br> <hr>
+</body>
+
+<footer id="sp">
+    <p>😎Spessoa</p>
+    <img src="icone_linkidin20.png" alt=""> 
+    <a href="https://www.linkedin.com/in/sfpessoas/" class="rede_sociais" target="_blank">Linkedin</a> 
+    <img src="icone_github20.png" alt="">
+    <a href="https://github.com/Sfpessoa"class="rede_sociais" target="_blank">GitHub</a>
+</footer>
+
+</html>
